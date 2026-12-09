@@ -65,7 +65,8 @@ journalism ──▶ software engineering @ ISIL (2024) ──▶ Salesforce boo
 
 ### 🛠️ Currently building
 
-- **Mike's Digital Playground** — my portfolio: Next.js + TypeScript, seven working demos and a raccoon named Chamba. *(repo coming soon)*
-- **Pulse API** — a Spring Boot REST API for restaurant orders: layered architecture, validation, Problem Details, Flyway, tests, Docker. *(repo coming soon)*
+- **[Jalón](https://github.com/MikeOtaegui/jalon-app-movil)** — a ride-hailing app for Lima: Kotlin + Jetpack Compose + Firebase. Passenger and driver in the same app, and the car moves on the map in real time.
+- **[Mike's Digital Playground](https://github.com/MikeOtaegui/mikes-digital-playground)** — my portfolio: Next.js + TypeScript, seven working demos and a raccoon named Chamba.
+- **[Pulse API](https://github.com/MikeOtaegui/pulse-api)** — a Spring Boot REST API for restaurant orders: layered architecture, validation, Problem Details, Flyway, tests, Docker.
 
 <sub>Not an expert in everything. Just curious enough to keep figuring things out.</sub>
