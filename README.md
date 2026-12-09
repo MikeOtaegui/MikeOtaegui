@@ -65,6 +65,9 @@ journalism ──▶ software engineering @ ISIL (2024) ──▶ Salesforce boo
 
 ### 🛠️ Currently building
 
+- **[AEGIS NEXUS](https://github.com/MikeOtaegui/aegis-nexus)** — a platform for security teams: import scanner results, triage findings, follow incidents and compliance controls. Java 21 + Spring Boot, PostgreSQL with row-level security, React. It grew out of what I do at work every day.
+- **[Kardex](https://github.com/MikeOtaegui/kardex)** — sales and inventory for small businesses in Peru: C# / .NET 8, SQL Server and Angular. Stock per warehouse and a kardex valued at weighted average cost.
+- **[Bolsillo](https://github.com/MikeOtaegui/bolsillo)** — an iPhone app that reads the SUNAT QR on a receipt and logs the expense for you. SwiftUI, SwiftData and Apple's on-device model.
 - **[Jalón](https://github.com/MikeOtaegui/jalon-app-movil)** — a ride-hailing app for Lima: Kotlin + Jetpack Compose + Firebase. Passenger and driver in the same app, and the car moves on the map in real time.
 - **[Mike's Digital Playground](https://github.com/MikeOtaegui/mikes-digital-playground)** — my portfolio: Next.js + TypeScript, seven working demos and a raccoon named Chamba.
 - **[Pulse API](https://github.com/MikeOtaegui/pulse-api)** — a Spring Boot REST API for restaurant orders: layered architecture, validation, Problem Details, Flyway, tests, Docker.
