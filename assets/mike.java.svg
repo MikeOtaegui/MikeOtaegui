@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420" role="img" aria-label="Mike.java: a Java class describing Mike — junior software developer, backend Java, full stack and application security.">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace; font-size: 15px; }
+    .l { opacity: 0; animation: in 0.5s ease-out forwards; }
+    @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    .k { fill: #cc7832; } .t { fill: #e8bf6a; } .s { fill: #9fb27a; } .c { fill: #6f6a60; } .p { fill: #a9b7c6; } .a { fill: #bbb529; } .n { fill: #eae5da; }
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .l { animation: none; opacity: 1; } .caret { animation: none; } }
+  </style>
+  <rect width="820" height="420" rx="14" fill="#1e1f1c"/>
+  <rect x="0.5" y="0.5" width="819" height="419" rx="14" fill="none" stroke="#eae5da" stroke-opacity="0.1"/>
+  <rect width="820" height="40" rx="14" fill="#262622"/>
+  <rect y="26" width="820" height="14" fill="#262622"/>
+  <circle cx="22" cy="20" r="6" fill="#c9645a"/><circle cx="42" cy="20" r="6" fill="#d6a24a"/><circle cx="62" cy="20" r="6" fill="#9fb27a"/>
+  <rect x="92" y="8" width="120" height="32" rx="6" fill="#1e1f1c"/>
+  <text x="108" y="29" class="mono" font-size="13" fill="#eae5da">Mike.java</text>
+
+  <g class="mono">
+    <!-- gutter -->
+    <g fill="#4d4a44" text-anchor="end">
+      <text x="44" y="78">1</text><text x="44" y="102">2</text><text x="44" y="126">3</text><text x="44" y="150">4</text><text x="44" y="174">5</text>
+      <text x="44" y="198">6</text><text x="44" y="222">7</text><text x="44" y="246">8</text><text x="44" y="270">9</text><text x="44" y="294">10</text>
+      <text x="44" y="318">11</text><text x="44" y="342">12</text><text x="44" y="366">13</text><text x="44" y="390">14</text>
+    </g>
+    <text x="64" y="78" class="l" style="animation-delay:.2s"><tspan class="c">/** From words to code. Still learning, still building. */</tspan></text>
+    <text x="64" y="102" class="l" style="animation-delay:.5s"><tspan class="k">public class </tspan><tspan class="n">Mike </tspan><tspan class="k">extends </tspan><tspan class="n">Developer </tspan><tspan class="k">implements </tspan><tspan class="n">Curious</tspan><tspan class="p"> {</tspan></text>
+    <text x="64" y="150" class="l" style="animation-delay:.9s"><tspan dx="32" class="k">String   </tspan><tspan class="p">role    = </tspan><tspan class="s">"Junior Software Developer"</tspan><tspan class="p">;</tspan></text>
+    <text x="64" y="174" class="l" style="animation-delay:1.2s"><tspan dx="32" class="k">String[] </tspan><tspan class="p">focus   = { </tspan><tspan class="s">"Backend Java"</tspan><tspan class="p">, </tspan><tspan class="s">"Full stack"</tspan><tspan class="p">, </tspan><tspan class="s">"AppSec"</tspan><tspan class="p"> };</tspan></text>
+    <text x="64" y="198" class="l" style="animation-delay:1.5s"><tspan dx="32" class="k">String[] </tspan><tspan class="p">atWork  = { </tspan><tspan class="s">"Java 7–17"</tspan><tspan class="p">, </tspan><tspan class="s">"Spark"</tspan><tspan class="p">, </tspan><tspan class="s">"Linux"</tspan><tspan class="p">, </tspan><tspan class="s">"SAST"</tspan><tspan class="p"> };</tspan></text>
+    <text x="64" y="222" class="l" style="animation-delay:1.8s"><tspan dx="32" class="k">String[] </tspan><tspan class="p">learning = { </tspan><tspan class="s">"Spring Boot"</tspan><tspan class="p">, </tspan><tspan class="s">"React"</tspan><tspan class="p">, </tspan><tspan class="s">"Docker"</tspan><tspan class="p"> };</tspan></text>
+    <text x="64" y="246" class="l" style="animation-delay:2.1s"><tspan dx="32" class="k">String   </tspan><tspan class="p">next    = </tspan><tspan class="s">"Mechatronics"</tspan><tspan class="p">;  </tspan><tspan class="c">// robots, eventually</tspan></text>
+    <text x="64" y="294" class="l" style="animation-delay:2.5s"><tspan dx="32" class="a">@Override</tspan></text>
+    <text x="64" y="318" class="l" style="animation-delay:2.7s"><tspan dx="32" class="k">public </tspan><tspan class="n">String </tspan><tspan class="t">reviewFinding</tspan><tspan class="p">(</tspan><tspan class="n">Finding </tspan><tspan class="p">f) {</tspan></text>
+    <text x="64" y="342" class="l" style="animation-delay:3.0s"><tspan dx="64" class="k">return </tspan><tspan class="p">f.</tspan><tspan class="t">isReal</tspan><tspan class="p">() ? </tspan><tspan class="s">"fix it"</tspan><tspan class="p"> : </tspan><tspan class="s">"false positive, documented"</tspan><tspan class="p">;</tspan></text>
+    <text x="64" y="366" class="l" style="animation-delay:3.2s"><tspan dx="32" class="p">}</tspan></text>
+    <text x="64" y="390" class="l" style="animation-delay:3.4s"><tspan class="p">}</tspan></text>
+    <rect class="caret" x="80" y="375" width="9" height="18" fill="#c87543"/>
+  </g>
+</svg>
